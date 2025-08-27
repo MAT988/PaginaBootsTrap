@@ -1,0 +1,164 @@
+/* DECLARACION DE VARIABLES GLOBALES */
+:root{
+    --color-primario:  #EC111A;
+    --color-secundario:  #7a0404;
+    --color-terciario:  #002442;
+    --color-parrafos:  #53575A;
+    --color-titulos:  #282D31;
+    --color-sombras:  #282D31;
+    --z-normal: 1;
+    --z-tooltip: 10;
+    --z-fixed: 100;
+    --z-modal: 1000;
+}
+
+/* SELECTOR UNIVERSAL */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* SELECTOR DE CLASE */
+.titulo-2 {
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 1.5em;
+    letter-spacing: -lpx;
+    margin-bottom: -10px;
+}
+
+/* SELECTOR DE CLASE */
+.titulo-1{
+    font-family: 'roboto';
+    font-weight: 600;
+    color: var(--color-primario);
+    font-size: 1.9em;
+    letter-spacing: -lpx;
+    margin-top: .4em;
+}
+
+/* SELECTOR DE CLASE */
+.parrafo {
+    font-family: 'Roboto';
+    color: var(-color-parrafos);
+    text-align: justify;
+    line-height: 1.5em;
+    font-size:0.95em;
+    color:var(--color-parrafos)
+}
+
+/* SELECTOR DE CLASE */
+.boton {
+    background-color: var(--color-primario);
+    color: #fff;
+    padding: 0.6em;
+    border-radius: .5em;
+    font-family: 'Roboto';
+    font-weight: 500;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+/* SELECTOR DE CLASE CON EL EFECTO DE QUE EL MOUSE ESTE SOBRE EL OBJETO*/
+.boton:hover {
+    color:   #fff;
+    background-color: var(--color-secundario);
+    transition: background-color .5s ease-in-out;
+}
+
+/* SELECTOR DE CLASE */
+.boton-whatsapp{
+    position: fixed;
+    bottom: 1em;
+    left: 55.5em;
+    font-size: 1.5em;
+    background-color: #4dc247;
+    padding: .3em 1em;
+    border-radius: 100%;
+    line-height: 2.5em;
+    color: #fff;
+    z-index: var(--z-fixed);
+    border:2px solid rgb(30, 25, 25);
+}
+/* SELECTOR DE CLASE CON EL EFECTO DE QUE EL MOUSE ESTE SOBRE EL OBJETO*/
+.boton-whatsapp:hover{
+    color: #fff;
+    background-color: #35ad32;
+}
+/* SELECTOR DE CLASE */
+.imagen{
+    border-radius:20px;
+}
+/* SELECTOR DE CLASE */
+.row{
+    margin-top:8em;
+}
+/* SELECTOR DE CLASE */
+.container{
+    margin-bottom: 8em;
+}
+
+/* INICIO DE MENU*/
+header{
+    background-color: var(--color-terciario);
+    position: fixed;
+    top:0;
+    width: 100%;
+    z-index: var(--z-modal);
+    box-shadow: 4px 4px 2px var(--color-sombras);
+}
+
+.img-logo{
+  width: 8em;
+  height: 8em;
+}
+
+
+
+.menu{
+    width:85%;
+    margin: auto;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+/* FIN DE MENU */
+
+.icono-menu{
+    display: none;
+}
+#enlaces a{
+    color:rgb(243, 226, 226);
+    text-decoration: none;
+    padding: .5em;
+    font-size: .9em;
+    font-family: 'verdana';
+}
+@media screen and (max-width:1023px){
+    .menu{
+        flex-direction: column;
+    }
+    .icono-menu{
+        display: block;
+        color:white;
+        font-size: 2em;
+        margin-top: .5em;
+    }
+    .logo{
+        display: flex;
+        justify-content: space-between;
+        width:100%;
+    }
+    
+    .enlaces{
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+        width: 100%;
+    }
+    .btn-menu{
+        margin-top: 1.4em;
+    }
+
+}
